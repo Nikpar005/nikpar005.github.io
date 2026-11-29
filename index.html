@@ -240,7 +240,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
    <p class="lead"><span lang="el">Μοντέρ και δημιουργός περιεχομένου από την Αθήνα: short-form, YouTube storytelling και πλήρης παραγωγή, από την κάμερα μέχρι το τελικό export. Γράφω και κώδικα, σε Python και web, για να δουλεύω πιο γρήγορα και πιο έξυπνα.</span><span lang="en">Editor and content creator based in Athens: short-form, YouTube storytelling and full production, from camera to final export. I also write code, in Python and for the web, to work faster and smarter.</span></p>
    <div class="stats">
     <div><b data-n="500" data-s="+">500<sup>+</sup></b><span><span lang="el">shorts σε μοντάζ</span><span lang="en">shorts edited</span></span></div>
-    <div><b data-n="36" data-s="K">36<sup>K</sup></b><span><span lang="el">views σε επεισόδιο που σκηνοθέτησα, γύρισα και έκανα μοντάζ</span><span lang="en">views on an episode I directed, shot and edited</span></span></div>
+    <div><b data-n="3.5" data-d="1" data-s="M+">3.5<sup>M+</sup></b><span><span lang="el">views στα long-form βίντεο που έχω κάνει μοντάζ</span><span lang="en">views on the long-form videos I have edited</span></span></div>
     <div><b data-n="200" data-s="+">200<sup>+</sup></b><span><span lang="el">long-form βίντεο σε μοντάζ</span><span lang="en">long-form videos edited</span></span></div>
     <div><b data-n="2018" data-s="">2018</b><span><span lang="el">ξεκίνησα μοντάζ, επαγγελματικά από το 2023</span><span lang="en">started editing, professionally since 2023</span></span></div>
    </div>
@@ -503,7 +503,7 @@ const cio=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)retur
  const b=x.target,n=+b.dataset.n,suf=b.dataset.s,sup=suf?'<sup>'+suf+'</sup>':'';
  if(reduce){b.innerHTML=n+sup;return}
  const t0=performance.now(),d=1600;
- const f=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);b.innerHTML=Math.round(n*e)+sup;if(k<1)requestAnimationFrame(f)};
+ const f=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);b.innerHTML=(n*e).toFixed(+(b.dataset.d||0))+sup;if(k<1)requestAnimationFrame(f)};
  requestAnimationFrame(f)}),{threshold:.6});
 document.querySelectorAll(".stats b[data-n]").forEach(b=>{b.innerHTML="0"+(b.dataset.s?'<sup>'+b.dataset.s+'</sup>':'');cio.observe(b)});
 // active nav link
