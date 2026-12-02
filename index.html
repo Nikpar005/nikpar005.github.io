@@ -75,7 +75,10 @@ nav .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,16px);fl
 .stats b{display:block;font:500 clamp(38px,4.6vw,56px)/1 var(--serif);font-variant-numeric:tabular-nums}
 .stats b sup{font-size:.55em;color:var(--rec);vertical-align:.5em;margin-left:2px}
 .stats span{font-size:13px;color:var(--mute);display:block;margin-top:8px;line-height:1.4}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.ctas{display:flex;gap:12px 24px;flex-wrap:wrap;align-items:center}
+.textlink{color:var(--mute);text-decoration:none;font-weight:500;border-bottom:1px solid var(--line);padding:10px 0}
+.textlink:hover{color:var(--ink);border-color:var(--rec)}
+.stats.lf{margin:0 0 40px;max-width:640px}
 
 /* doors */
 .doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
@@ -237,12 +240,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
    <div class="stats">
     <div><b data-n="500" data-s="+">500<sup>+</sup></b><span><span lang="el">shorts σε μοντάζ</span><span lang="en">shorts edited</span></span></div>
     <div><b data-n="25" data-s="M+">25<sup>M+</sup></b><span><span lang="el">views στα shorts</span><span lang="en">views on shorts</span></span></div>
-    <div><b data-n="200" data-s="+">200<sup>+</sup></b><span><span lang="el">long-form βίντεο σε μοντάζ</span><span lang="en">long-form videos edited</span></span></div>
-    <div><b data-n="4.5" data-d="1" data-s="M+">4.5<sup>M+</sup></b><span><span lang="el">views στα long-form</span><span lang="en">views on long-form</span></span></div>
    </div>
    <div class="ctas">
-    <a class="btn solid" href="#editor"><span lang="el">Δες τη δουλειά μου</span><span lang="en">See my work</span></a>
-    <a class="btn" href="#contact"><span lang="el">Ζήτα προσφορά</span><span lang="en">Get a quote</span></a>
+    <a class="btn solid" href="#contact"><span lang="el">Ζήτα προσφορά</span><span lang="en">Get a quote</span></a>
+    <a class="textlink" href="#editor"><span lang="el">ή δες τη δουλειά μου ↓</span><span lang="en">or see my work ↓</span></a>
    </div>
   </div>
  </div>
@@ -272,7 +273,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  <div class="wrap">
   <div class="chap-head reveal">
    <div>
-    <div class="kicker"><span class="dot"></span>Video editor</div>
     <h2><span lang="el">Ρυθμός, ιστορία, μουσική.</span><span lang="en">Pace, story, music.</span></h2>
     <p class="lead"><span lang="el">Από storytelling βίντεο και podcasts μέχρι shorts που πουλάνε. Πάτα σε οποιοδήποτε βίντεο για να παίξει εδώ.</span><span lang="en">From storytelling videos and podcasts to shorts that sell. Tap any video to play it right here.</span></p>
    </div>
@@ -280,7 +280,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
   <div class="feature reveal">
    <div>
-    <button class="player" type="button" data-id="lZPQ3Gx1Jug" aria-label="Play: Οι Θαυμάσιοι, episode 2"></button>
+    <button class="player" type="button" data-id="lZPQ3Gx1Jug" aria-label="Tzavasgr: play video"></button>
    </div>
    <div>
     <span class="label">Tzavasgr</span>
@@ -292,6 +292,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
    </div>
   </div>
 
+  <div class="stats lf reveal">
+    <div><b data-n="200" data-s="+">200<sup>+</sup></b><span><span lang="el">long-form βίντεο σε μοντάζ</span><span lang="en">long-form videos edited</span></span></div>
+    <div><b data-n="4.5" data-d="1" data-s="M+">4.5<sup>M+</sup></b><span><span lang="el">views στα long-form</span><span lang="en">views on long-form</span></span></div>
+   </div>
   <div class="grid3" id="longs"></div>
   <p style="margin-top:28px"><a class="btn" href="https://www.youtube.com/watch?v=BfcJJkf7CbY&list=PLgPBZefkeoDgRY7haIPpPpO2iXi1ky9YN" target="_blank" rel="noopener"><span lang="el">Όλα τα long-form βίντεο</span><span lang="en">All long-form videos</span> ↗</a></p>
 
@@ -339,7 +343,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  <div class="wrap">
   <div class="chap-head reveal">
    <div>
-    <div class="kicker"><span class="dot"></span>Developer</div>
     <h2><span lang="el">Γράφω και τον κώδικα.</span><span lang="en">I write the code, too.</span></h2>
     <p class="lead"><span lang="el">Φοιτητής στο Τμήμα Τεχνολογιών Ψηφιακής Βιομηχανίας του ΕΚΠΑ. Χτίζω full-stack εφαρμογές και εργαλεία σε Python.</span><span lang="en">Student at the Department of Digital Industry Technologies, University of Athens. I build full-stack applications and Python tools.</span></p>
    </div>
@@ -390,7 +393,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section class="band chap" id="about">
  <div class="wrap about">
   <div class="reveal">
-   <div class="kicker"><span class="dot"></span><span lang="el">Σχετικά</span><span lang="en">About</span></div>
    <h2><span lang="el">Δύο δουλειές, ένα μυαλό.</span><span lang="en">Two crafts, one mind.</span></h2>
    <p class="lead"><span lang="el">Ξεκίνησα το μοντάζ το 2018 για πλάκα και από το 2023 το κάνω επαγγελματικά, με σταθερούς πελάτες στο YouTube και στα social media. Παράλληλα σπουδάζω τεχνολογία, γιατί μου αρέσει να καταλαβαίνω πώς δουλεύουν τα πράγματα και να τα φτιάχνω καλύτερα.</span><span lang="en">I started editing in 2018 for fun and have done it professionally since 2023, with regular clients on YouTube and social media. Alongside that I study technology, because I like understanding how things work and making them better.</span></p>
   </div>
@@ -406,7 +408,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- ===================== CONTACT ===================== -->
 <section class="band chap contact" id="contact">
  <div class="wrap reveal">
-  <div class="kicker" style="justify-content:center"><span class="dot"></span><span lang="el">Επικοινωνία</span><span lang="en">Contact</span></div>
   <h2><span lang="el">Ας φτιάξουμε κάτι.</span><span lang="en">Let’s make something.</span></h2>
   <p class="lead" style="margin:18px auto 0"><span lang="el">Πες μου για το project σου και θα σου στείλω προσφορά.</span><span lang="en">Tell me about your project and I’ll send you a quote.</span></p>
   <div class="mail">nikpar005@gmail.com</div>
@@ -444,7 +445,7 @@ const thumb=id=>"https://i.ytimg.com/vi/"+encodeURIComponent(id)+"/hqdefault.jpg
 const face=(id,label)=>'<span class="ph">'+esc(label)+'</span><img loading="lazy" alt="" src="'+thumb(id)+'" onerror="this.remove()"><span class="play"></span>';
 
 document.getElementById("longs").innerHTML=longs.map(v=>
- '<div class="card reveal"><button class="player" type="button" data-id="'+esc(v.id)+'" aria-label="Play">'+face(v.id,v.who)+'</button>'+
+ '<div class="card reveal"><button class="player" type="button" data-id="'+esc(v.id)+'" aria-label="'+esc(v.who)+': play video">'+face(v.id,v.who)+'</button>'+
  '<span class="label" style="display:block;margin-top:14px">'+esc(v.who)+'</span>'+
  '<h4 style="margin-top:4px"><span lang="el">'+esc(v.el)+'</span><span lang="en">'+esc(v.en)+'</span></h4>'+
  '<p><span lang="el">'+esc(v.cel)+'</span><span lang="en">'+esc(v.cen)+'</span> · <a class="yt" href="https://www.youtube.com/watch?v='+esc(v.id)+'" target="_blank" rel="noopener">YouTube ↗</a></p></div>').join("");
@@ -454,7 +455,7 @@ feat.innerHTML=face(feat.dataset.id,"Tzavasgr");
 
 const rail=document.getElementById("rail");
 const drawRail=f=>{rail.innerHTML=shorts.filter(s=>f==="all"||s.who===f).map(s=>
- '<div><button class="player v" type="button" data-id="'+esc(s.id)+'" aria-label="Play short: '+esc(s.who)+'">'+face(s.id,s.who)+'</button>'+
+ '<div><button class="player v" type="button" data-id="'+esc(s.id)+'" aria-label="'+esc(s.who)+': play short">'+face(s.id,s.who)+'</button>'+
  '<div class="who"><span class="dot"></span>'+esc(s.who)+' · <a class="yt" href="https://www.youtube.com/shorts/'+esc(s.id)+'" target="_blank" rel="noopener">↗</a></div></div>').join("");rail.scrollLeft=0};
 const whos=["all",...new Set(shorts.map(s=>s.who))];
 const chips=document.getElementById("chips");
